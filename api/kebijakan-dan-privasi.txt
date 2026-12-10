@@ -1,0 +1,73 @@
+MoBelanja Kebijakan Privasi
+
+Kebijakan Privasi ini mengatur cara aplikasi MoBelanja mengumpulkan, menggunakan, memelihara, dan mengungkapkan informasi yang dikumpulkan dari para pengguna aplikasi MoBelanja.
+
+1. Informasi yang Kami Kumpulkan
+
+Kami mungkin mengumpulkan dua jenis informasi dari Pengguna Aplikasi:
+
+A. Informasi yang Dikumpulkan Secara Otomatis
+
+Informasi ini dikumpulkan saat Anda menggunakan Aplikasi kami.
+
+    Data Perangkat dan Penggunaan: Informasi non-pribadi mengenai perangkat Anda, seperti model perangkat, sistem operasi, pengidentifikasi unik perangkat (misalnya, ID Iklan Android), waktu dan tanggal penggunaan, dan fitur Aplikasi mana yang Anda gunakan.
+
+    Data Log: Informasi yang dibuat secara otomatis oleh server saat Anda menggunakan Aplikasi, yang mungkin mencakup alamat IP, jenis browser, atau riwayat crash.
+
+    Data lokasi yang kasar atau tepat.
+
+B. Informasi yang Diberikan Secara Sukarela
+
+Informasi ini hanya dikumpulkan jika Anda secara sukarela memberikannya kepada kami.
+
+    Informasi Akun: Jika Aplikasi Anda memerlukan pendaftaran, kami mungkin mengumpulkan nama pengguna, alamat email, atau informasi lain yang Anda berikan saat membuat akun.
+
+    Komunikasi: Informasi yang Anda kirimkan kepada kami saat Anda menghubungi dukungan pelanggan atau mengirimkan feedback kepada kami.
+
+2. Bagaimana Kami Menggunakan Informasi yang Dikumpulkan
+
+Kami menggunakan informasi yang kami kumpulkan untuk tujuan berikut:
+
+    Untuk Menyediakan Layanan: Untuk mengoperasikan dan memelihara fitur Aplikasi yang Anda minta.
+
+    Untuk Meningkatkan Aplikasi: Untuk memahami bagaimana Pengguna kami menggunakan layanan dan sumber daya yang disediakan di Aplikasi kami, sehingga kami dapat meningkatkan pengalaman pengguna dan kualitas produk.
+
+    Untuk Personalisasi: Untuk mempersonalisasi pengalaman Anda dan merespons kebutuhan individu Anda dengan lebih baik (misalnya, menyimpan preferensi Anda).
+
+    Untuk Analitik dan Iklan (JIKA DIGUNAKAN): Kami mungkin menggunakan layanan pihak ketiga seperti Google Analytics atau layanan iklan pihak ketiga untuk menampilkan iklan yang relevan atau untuk menganalisis penggunaan Aplikasi.
+
+3. Berbagi Informasi Anda
+
+Kami tidak menjual, memperdagangkan, atau menyewakan informasi identifikasi pribadi Pengguna kepada pihak lain. Kami hanya dapat membagikan informasi dalam kondisi berikut:
+
+    Penyedia Layanan Pihak Ketiga: Kami dapat menggunakan layanan pihak ketiga untuk membantu mengoperasikan bisnis kami dan Aplikasi (misalnya, hosting, analitik, layanan crash reporting). Pihak ketiga ini hanya diizinkan untuk menggunakan informasi Anda sejauh yang diperlukan untuk menyediakan layanan ini kepada kami.
+
+    Kewajiban Hukum: Kami dapat mengungkapkan informasi Anda jika diwajibkan oleh hukum, untuk mematuhi panggilan pengadilan, atau proses hukum serupa lainnya.
+
+4. Layanan Pihak Ketiga (Third-Party Services)
+
+Aplikasi ini mungkin berisi tautan ke situs web, layanan, atau komponen pihak ketiga lainnya. Kebijakan Privasi ini tidak berlaku untuk situs web pihak ketiga tersebut. Kami mendorong Anda untuk meninjau kebijakan privasi mereka.
+
+5. Keamanan
+
+Kami mengambil langkah-langkah yang sesuai untuk melindungi dari akses, perubahan, pengungkapan, atau penghancuran informasi pribadi dan data yang tersimpan secara tidak sah. Namun, tidak ada metode transmisi melalui Internet, atau metode penyimpanan elektronik yang 100% aman.
+
+6. Privasi Anak-anak (Children's Privacy)
+
+Aplikasi kami tidak secara sengaja mengumpulkan informasi yang dapat diidentifikasi secara pribadi dari anak-anak di bawah usia 13 tahun. Jika Anda adalah orang tua atau wali dan Anda mengetahui bahwa anak Anda telah memberikan kami informasi pribadi, silakan hubungi kami agar kami dapat menghapus informasi tersebut. 
+
+7. Perubahan pada Kebijakan Privasi Ini
+
+MoBelanja memiliki kebijakan untuk memperbarui Kebijakan Privasi ini kapan saja. Kami akan merevisi tanggal pembaruan di bagian bawah halaman ini. Kami mendorong Pengguna untuk sering memeriksa halaman ini untuk setiap perubahan.
+
+8. Persetujuan Anda terhadap Ketentuan Ini
+
+Dengan menggunakan Aplikasi ini, Anda menyatakan persetujuan Anda terhadap Kebijakan Privasi ini. Jika Anda tidak menyetujui kebijakan ini, mohon jangan gunakan Aplikasi kami.
+
+9. Menghubungi Kami
+
+Jika Anda memiliki pertanyaan tentang Kebijakan Privasi ini, praktik Aplikasi kami, atau urusan Anda dengan Aplikasi ini, silakan hubungi kami di:
+
+Email: momakanapp@gmail.com
+
+Tanggal Efektif: 18 September 2026

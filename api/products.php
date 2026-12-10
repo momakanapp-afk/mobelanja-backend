@@ -16,13 +16,10 @@ $sqids = new Sqids(minLength: 10, alphabet:"iwf2UnDlRmsKSI0XTxqMvZ84y1EWkVrejzGh
 
 // 1. Jalankan verifikasi
 // Jika token invalid/missing, script langsung mati dan me-return HTTP 401 otomatis
-$userToken = ClerkAuth::authenticate();
+// $userToken = ClerkAuth::authenticate();
 
-// // 2. Ambil data dari payload JWT jika token VALID
-$clerkUserId = $userToken->sub; 
-
-// SUCCESS TEST !
-// user_3IZkCyaT8suoAKJYva3hEOsPlsA
+// 2. Ambil data dari payload JWT jika token VALID
+// $clerkUserId = $userToken->sub; 
 
 $formatRp = function($nomi) {
   $nfo = 'Rp.'. number_format($nomi,0,',','.');
@@ -43,6 +40,7 @@ if (!isset($_POST['searchq'])) {
       '_id', p._id,
       'toko_id', p.Toko_id,
       'toko_nama', t.name,
+      'toko_image', t.imageurl,
       'name', p.name,
       'description', p.description,
       'price', p.price,
